@@ -1,0 +1,57 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+  <!-- NAME -->
+  <input type="text" formControlName="name" placeholder="Enter Name">
+
+  @if(form.get('name')?.invalid && form.get('name')?.touched){
+    <p>Name is required</p>
+  }
+
+    @if(form.get('name')?.invalid && form.get('name')?.touched?.errors?.["username"]){
+    <p>Name is invalid</p>
+  }
+
+  <br><br>
+
+  <!-- RADIO BUTTON -->
+  <label>Gender:</label>
+
+  <input type="radio" value="Male" formControlName="gender"> Male
+  <input type="radio" value="Female" formControlName="gender"> Female
+
+  @if(form.get('gender')?.invalid && form.get('gender')?.touched){
+    <p>Select gender</p>
+  }
+
+  <br><br>
+
+  <!-- DROPDOWN -->
+  <label>Country:</label>
+
+  <select formControlName="country">
+    <option value="">Select</option>
+    <option value="India">India</option>
+    <option value="USA">USA</option>
+    <option value="UK">UK</option>
+  </select>
+
+  @if(form.get('country')?.invalid && form.get('country')?.touched){
+    <p>Select country</p>
+  }
+
+  <br><br>
+
+  <!-- CHECKBOX (FormArray) -->
+  <label>Skills:</label>
+
+  <input type="checkbox" value="HTML" (change)="handleChange($event)"> HTML
+  <input type="checkbox" value="CSS" (change)="handleChange($event)"> CSS
+  <input type="checkbox" value="JS" (change)="handleChange($event)"> JS
+  <input type="checkbox" value="Angular" (change)="handleChange($event)"> Angular
+
+  <br><br>
+
+  <!-- SUBMIT -->
+  <button type="submit" [disabled]="form.invalid">Submit</button>
+
+</form>

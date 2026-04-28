@@ -1,0 +1,23 @@
+<h1 class="text-center">UserData</h1>
+
+<table>
+    <tr>
+        <th>name</th>
+        <th>age</th>
+        <th>city</th>
+        <th>dis</th>
+        <th>salary</th>
+    </tr>
+
+    @for(data of userData; track $index){
+        <tr>
+            <td>{{data.name | titlecase}}</td>
+            <td>{{data.age}}</td>
+            <td>{{data.city | reversePipe}}</td>
+            <td>{{data.dis}}</td>
+            <td>{{data.salary}}</td>
+        </tr>
+    } @empty{
+        <p>no data</p>
+    }
+</table>

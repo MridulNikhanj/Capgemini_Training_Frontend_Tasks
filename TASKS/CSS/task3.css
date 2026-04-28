@@ -1,0 +1,40 @@
+body {
+    font-family: Georgia, serif;
+    margin: 40px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-top: 30px;
+}
+
+.biryani li {
+    color: goldenrod;
+}
+
+.biryani li ul li {
+    color: black;
+}
+
+.biryani > li:last-child {
+    color: turquoise;
+}
+
+
+.jet li {
+    color: goldenrod;
+}
+
+
+.lassi li {
+    color: darkgreen;
+}
+
+
+.lassi li ul li {
+    color: brown;
+}
+
+.lassi li:nth-child(3) {
+    font-weight: bold;
+}

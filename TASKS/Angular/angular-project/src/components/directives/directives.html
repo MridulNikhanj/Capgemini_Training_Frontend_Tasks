@@ -1,0 +1,134 @@
+<p [ngClass]="'paraClass'" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt deleniti unde dolorum cumque reprehenderit accusamus adipisci repellendus pariatur? Laudantium natus corrupti nostrum repellat debitis harum odio sequi voluptate magni beatae!</p>
+
+
+<p [ngClass] = "className">
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloribus minima repellat quaerat, molestias animi at odio voluptatibus, incidunt iusto sed dolor libero, repellendus omnis a temporibus dolorum sint aspernatur earum!
+</p>
+
+<button (click)="toggleFunction()">Change Color</button>
+
+
+<p [ngClass]="isLogged ? 'success' : 'error'">
+  {{ isLogged ? 'Login Successful' : 'Login Failed' }}
+</p>
+
+
+<p [ngClass]="['class1','class2','class3', 'class4']">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum qui eum aut fuga nesciunt dicta ratione reprehenderit sunt laudantium consequuntur consectetur eligendi temporibus hic quos adipisci cupiditate, exercitationem sapiente ut.
+</p>
+
+
+<div [ngClass]="{
+    class1: isActive,
+    class2: isDisabled
+}">
+
+</div>
+
+<br><br><br><br>
+
+
+
+<section [ngStyle]="{
+    color: 'red',
+    background: 'yellow',
+   
+}">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque aperiam cumque at animi, possimus atque ipsa excepturi hic reiciendis impedit soluta quod nulla sequi dolores unde tempore enim blanditiis sapiente!
+</section>
+
+
+<p *ngIf="isLogged">UserLoggedIn</p>
+
+<button (click)="handlePara()">{{isLogged ? 'hidePara' : 'showPara'}}</button>
+
+
+<br><br><br>
+
+
+<p *ngIf="para; else data">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Non consectetur, quidem maxime libero omnis magnam, commodi voluptas facilis ab illum velit eos minima iste sunt minus veniam tempora reiciendis quo.
+</p>
+<ng-template #data>
+    <p>hello user</p>
+</ng-template>
+
+
+
+
+<!-- <table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>City</th>
+        <th>isMarried</th>
+    </tr>
+    <tr *ngFor="let data of userData">
+        <td>{{data.name}}</td>
+        <td>{{data.age}}</td>
+        <td>{{data.city}}</td>
+        <td>{{data.isMarried}}</td>
+    </tr>
+</table> -->
+
+
+<div [ngSwitch]="apiStatus">
+    <p *ngSwitchCase="'success'">data fetching is done</p>
+    <p *ngSwitchCase="'pending'">data fetching is pending</p>
+    <p *ngSwitchCase="'error'">data fetching error</p>
+    <p *ngSwitchCase="'notreachable'">data fetching notreachable</p>
+    <h1 *ngSwitchDefault>the response is not valid response</h1>
+
+</div>
+
+
+
+
+@if (isLogged){
+    <p>this is one of the control flow statements</p>
+}
+@else{
+    <p>user is not logged in</p>
+}
+
+
+
+<table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>City</th>
+        <th>isMarried</th>
+    </tr>
+
+    @for (data of userData; track data.city){
+    <tr>
+        <td>{{data.name}}</td>
+        <td>{{data.age}}</td>
+        <td>{{data.city}}</td>
+        <td>{{data.isMarried}}</td>
+    </tr>
+} 
+@empty{
+    <p>emtpy collection</p>
+}
+</table>
+
+
+
+<br><br><br>
+
+
+@switch (apiStatus){
+    @case ("success"){
+        <p>data is success</p>
+    }
+
+    @case ("pending"){
+        <p>data is pending</p>
+    }
+
+    @default{
+        <small>wrong api response</small>
+    }
+}

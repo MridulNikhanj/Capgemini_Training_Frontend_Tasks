@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#outer{
+    border: 2px solid black;
+    height: 400px;
+    width: 400px;
+    margin: 20px auto;
+}
+
+#inner{
+    border: 2px solid red;
+    height: 200px;
+    width: 200px;
+    margin: 100px auto;
+
+}
+
+h3{
+    text-align: center;
+    padding-top: 90px;
+    
+}

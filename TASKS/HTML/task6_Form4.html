@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizza Order</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background-color: #f2f2f2;
+    }
+
+    .header {
+        background: yellow;
+        padding: 10px;
+        font-weight: bold;
+        font-size: xx-large;
+        text-align: left;
+        margin-left: 10.3rem;
+        margin-right: 10.3rem;
+    }
+
+    .container {
+        width: 80%;
+        margin: auto;
+        background: #fff;
+        padding: 20px;
+        border: 1px solid #ccc;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    h2 img {
+        width: 30px;
+    }
+
+    label {
+        display: inline-block;
+        width: 200px;
+        margin-bottom: 10px;
+    }
+
+    input, select, textarea {
+        padding: 5px;
+        margin-bottom: 10px;
+    }
+
+    .menu-item {
+        display: flex;
+        align-items: center;
+        margin: 20px 0;
+    }
+
+    .menu-item img {
+        width: 80px;
+        margin-right: 20px;
+    }
+
+    .highlight {
+        background: yellow;
+        font-weight: bold;
+    }
+
+    .section-title {
+        font-style: italic;
+        margin-top: 20px;
+    }
+
+    .submit-btn {
+        margin-top: 20px;
+        padding: 8px 15px;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="header"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s" height="20px" width="20px">
+    Pizza Mania
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s" height="20px" width="20px"></div>
+
+<div class="container">
+
+<h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s">
+    Pizza Order Here
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s">
+</h2>
+
+<form>
+
+    <label>First Name:</label>
+    <input type="text" placeholder="First Name"><br>
+
+    <label>Last Name:</label>
+    <input type="text" placeholder="Last Name"><br>
+
+    <label>Email:</label>
+    <input type="email" placeholder="abc@example.com"><br>
+
+    <label>Contact:</label>
+    <input type="tel" placeholder="Ex-9898989898"><br>
+
+    <label>Preferred Delivery Date:</label>
+    <input type="date"><br>
+
+    <label>Size:</label><br>
+    Small <input type="radio" name="size">
+    Medium <input type="radio" name="size">
+    Large <input type="radio" name="size"><br><br>
+
+    <label class="highlight">Outlet:</label>
+    <select>
+        <option>Select Outlet</option>
+        <option>Outlet 1</option>
+        <option>Outlet 2</option>
+    </select>
+
+    <h3 class="section-title">Menu </h3>
+
+    <div class="menu-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s">
+        <input type="checkbox">
+        Hawaiian (150.00 ₹ <del>170.00₹</del>)
+        <select>
+            <option>1</option>
+            <option>2</option>
+        </select>
+    </div>
+
+    <div class="menu-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s">
+        <input type="checkbox">
+        Pepperoni (140.00 ₹ <del>160.00₹</del>)
+        <select>
+            <option>1</option>
+            <option>2</option>
+        </select>
+    </div>
+
+    <div class="menu-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s">
+        <input type="checkbox">
+        Vegetable (130.00 ₹ <del>150.00₹</del>)
+        <select>
+            <option>1</option>
+            <option>2</option>
+        </select>
+    </div>
+
+    <h3 class="section-title">Extra Details </h3>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s" width="30">
+    <label>Credit Card:</label>
+    <input type="text" placeholder="1234-5678-9123-1111">
+    <button type="button">Verify Card</button><br>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s" width="30">
+    <label>Pin:</label>
+    <input type="password" placeholder="421604"><br>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s" width="30">
+    <label class="highlight">Upload photo for discount:</label>
+    <input type="file"><br>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s" width="30">
+    <label class="highlight">Additional Note:</label>
+    <textarea rows="4" cols="30" placeholder="If any additional requirement please mention here"></textarea><br>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTNs7gICWF8xbRvObfkpYLYhBbl4G-gsk7w&s" width="30">
+    <label class="highlight">Rating:</label>
+    <input type="range" min="1" max="5"><br>
+
+    <center>
+        <button class="submit-btn">Submit Order</button>
+    </center>
+
+</form>
+
+</div>
+
+</body>
+</html>

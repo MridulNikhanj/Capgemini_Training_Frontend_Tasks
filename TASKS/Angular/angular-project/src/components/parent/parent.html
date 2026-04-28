@@ -1,0 +1,18 @@
+<p>parent works!</p>
+
+
+<h1>{{childData}}</h1>
+<app-child [parentData] ="msg" [parentData2] ="msg2" [parentData3] ="msg3" (notify)="getData($event)"></app-child>
+
+
+<!-- Template ref -->
+
+<input type="text" #inputref (input)="inputHandle(inputref.value)">
+
+<audio src="https://commondatastorage.googleapis.com/codeskulptor-assets/Evillaugh.ogg" controls #audio></audio>
+<button (click)="playAudio(audio)">{{audio.paused ? "play" : "pause"}}</button>
+
+
+<!-- Content Projection -->
+
+<p>sample text for content projection</p>

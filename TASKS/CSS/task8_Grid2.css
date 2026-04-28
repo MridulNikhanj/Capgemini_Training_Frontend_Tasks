@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    height: 80vh;
+    width: 70%;
+    border: 1px solid black;
+    margin:  50px auto;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+section{
+    border: 2px solid grey;
+    place-content: center;
+    text-align: center;
+
+}
+
+.box1{
+    grid-area: 1/1/4/2;
+    background-color: rgb(84, 255, 255);
+
+}
+.box2{
+    grid-area: 1/2/2/4;
+    background-color: rgb(84, 255, 255);
+
+}
+.box3{
+    grid-area: 1/4/2/5;
+    background-color: rgb(84, 255, 255);
+
+}
+.box4{
+    grid-area: 2/2/3/3;
+    background-color: rgb(84, 255, 255);
+}
+
+.box5{
+    grid-area: 2/3/3/4;
+    background-color: rgb(84, 255, 255);
+}
+.box6{
+    grid-area: 2/4/4/5;
+    background-color: rgb(84, 255, 255);
+
+}
+
+.box7{
+
+    grid-area: 3/2/4/3;
+    background-color: rgb(84, 255, 255);
+
+}
+
+.box8{
+
+    grid-area: 3/3/4/4;
+    background-color: rgb(84, 255, 255);
+
+}

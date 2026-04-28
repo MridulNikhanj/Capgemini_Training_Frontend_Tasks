@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #cfe3db;
+}
+
+.container {
+    width: 600px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 35px 40px; 
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: #2f3e3a;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.field {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #3b4a46;
+}
+
+
+.field input,
+.field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bfcfc9;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box; 
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+
+.radio-box {
+    flex: 1;
+    border: 1px solid #bfcfc9;
+    padding: 12px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    cursor: pointer;
+}
+
+
+.radio-box input {
+    order: 2;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #1e7f6b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #166b59;
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+        <legend><h2>Applicant Details</h2></legend>
+
+        <label for="fname">First Name: </label>
+        <input type="text" id="fname">
+        <br>
+        <br>
+        <label for="lname">Last Name: </label>
+        <input type="text" id="fname">
+        <br>
+        <br>
+        <label>Email:</label>
+        <input type="email">
+        <br>
+        <br>
+        <label>Enter your gender</label>
+        <br>
+        <input type="radio" name="gender">
+        <label for="male">male</label>
+        <input type="radio" name="gender">
+        <label for="female">female</label>
+        <input type="radio" name="gender">
+        <label for="others">others</label>
+        <br>
+        <br>
+        <label>Check your hobbies</label>
+        <br>
+        <input type="checkbox">
+        <label for="">Games</label>
+        <input type="checkbox">
+        <label for="">Music</label>
+        <input type="checkbox">
+        <label for="">Dance</label>
+
+        <br>
+        <br>
+
+        <p>Select your country</p>
+        <select name="country" id="country">
+            <option selected disabled>Select</option>
+
+            <optgroup label="Asia">
+                <option value="ind">India</option>
+                <option value="us">USA</option>
+                <option value="uae">UAE</option>
+            </optgroup>
+            <optgroup label="Europe">
+                <option value="ind">India</option>
+                <option value="us">USA</option>
+                <option value="uae">UAE</option>
+            </optgroup>
+        </select>
+
+        <br>
+        <br>
+
+        <label for="age">Enter your age:</label>
+        <input type="text" id="age">
+
+        <br>
+
+        <label for="age">Select Time:</label>
+        <input type="time">
+
+        <br>
+
+        <label for="age">Enter your DOB:</label>
+        <input type="date">
+
+        <br>
+
+        <label for="age">Enter your Mobile number:</label>
+        <input type="tel" id="phone" placeholder="+91 9876543210" minlength="10" maxlength="10" pattern="[0-9]{10}">
+
+        <br>
+
+        <label for="giturl">Enter your Git url:</label>
+        <input type="url">
+
+        <br>
+
+        <label for="range">Range:</label>
+        <input type="range" min="1" max="100" step="10">
+
+        <br>
+
+        <label for="file">Upload your resume:</label>
+        <input type="file" accept=".pdf">
+ 
+        <br>
+
+        <label for="pass">Paasword:</label>
+        <input type="password">
+
+        <br>
+
+        <label for="feedback">User Feedback:</label>
+        <textarea name="" id=""></textarea>
+
+
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+        <input type="reset">
+    </fieldset>
+    </form>
+
+
+
+</body>
+</html>

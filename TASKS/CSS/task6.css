@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#one{
+    height: 80vh;
+    width: 70vw;
+    border: 2px solid black;
+    margin: 100px auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+
+#two{
+    height: 80vh;
+    width: 70vw;
+    border: 2px solid black;
+    margin: 100px auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-content: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+section{
+    height: 15%;
+    width: 15%;
+    border: 2px solid green;
+    text-align: center;
+    align-items: center;
+}
+
+
